@@ -1,16 +1,318 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Task 3</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
-</head>
-<body>
-    
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 2</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="container">
+        <div class="nav-logo">
+          <div class="logo-box">DH</div>
+          <div class="logo-text">DIGITAL<br />HUNTERS</div>
+        </div>
+        <ul>
+          <li><a href="#" class="active">Главная</a></li>
+          <li><a href="#">О нас</a></li>
+          <li><a href="#">Проекты</a></li>
+          <li><a href="#">Услуги</a></li>
+          <li><a href="#">Контакты</a></li>
+        </ul>
+        <button class="nav-cta">
+          Связаться с нами <i class="ri-arrow-right-line"></i>
+        </button>
+      </div>
+    </nav>
 
-    
+    <!-- hero -->
+    <section class="hero">
+      <div
+        class="container"
+        style="
+          grid-column: 1/-1;
+          display: grid;
+          grid-template-columns: 1fr 1fr 1fr;
+          gap: 32px;
+          align-items: center;
+        "
+      >
+        <div class="hero-left">
+          <span class="overline">Мы создаем</span>
+          <h1>DIGITAL<br /><span>HUNTERS</span></h1>
+          <h2>Студия разработки<br />mobile и XR игр</h2>
+          <p>
+            Создаем уникальные мобильные и XR игры с захватывающим геймплеем и
+            сильной визуальной подачей.
+          </p>
+          <div class="hero-btns">
+            <button class="btn-primary">
+              Обсудить проект <i class="ri-arrow-right-line"></i>
+            </button>
+            <button class="btn-ghost">
+              <span class="play-icon"><i class="ri-play-fill"></i></span>
+              Смотреть шоурее!
+            </button>
+          </div>
+        </div>
 
-</body>
+        <div class="hero-center">
+          <div class="hero-char">
+            <div class="glow-ring"></div>
+            <div class="char-img">
+              <img src="images/image.png" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="feature-pill">
+            <div class="icon"><i class="ri-gamepad-line"></i></div>
+            Mobile<br />Игры
+          </div>
+          <div class="feature-pill">
+            <div class="icon"><i class="ri-glasses-line"></i></div>
+            XR / VR<br />Проекты
+          </div>
+          <div class="feature-pill">
+            <div class="icon"><i class="ri-rocket-2-line"></i></div>
+            Полный цикл<br />разработки
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- stats -->
+    <section class="stats">
+      <div class="container">
+        <div class="stats-card">
+          <span class="star-deco">
+            <img src="images/statsimg.png" alt="" />
+          </span>
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-num accent">6+</div>
+              <div class="stat-label">Лет опыта</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">25+</div>
+              <div class="stat-label">Реализованных<br />проектов</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">15M+</div>
+              <div class="stat-label">Скачиваний<br />наших игр</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">30+</div>
+              <div class="stat-label">Специалистов<br />в команде</div>
+            </div>
+          </div>
+          <span class="star-deco">
+            <img src="images/statsimg.png" alt="" />
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- projects -->
+    <section class="projects">
+      <div class="container">
+        <div class="section-head">
+          <div class="titles">
+            <span class="overline">Наши</span>
+            <h2>Проекты</h2>
+          </div>
+          <div class="arrows">
+            <button class="arrow-btn">
+              <i class="ri-arrow-left-line"></i>
+            </button>
+            <button class="arrow-btn">
+              <i class="ri-arrow-right-line"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="card-img">
+              <img src="images/sled-hockey.jpg" alt="Sled Hockey" />
+              <div class="card-title-overlay" style="color: #ff4444">
+                SLED<br />HOCKEY
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="tag">Sports</span>
+              <p>
+                Динамичный аркадный хоккей с уникальными механиками и
+                мультиплеером.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="platform-icons">
+                <i class="ri-android-line"></i>
+                <i class="ri-apple-line"></i>
+              </div>
+              <div class="card-arrow"><i class="ri-arrow-right-line"></i></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="card-img">
+              <img src="images/genesis.jpeg" alt="Project Genesis" />
+              <div class="card-title-overlay" style="color: #00d9a3">
+                PROJECT<br />GENESIS
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="tag">RPG / Survival</span>
+              <p>
+                XR RPG с глубокой историей, открытым миром и элементами
+                выживания.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="platform-icons">
+                <i class="ri-vip-diamond-line"></i>
+                <i class="ri-apple-line"></i>
+              </div>
+              <div class="card-arrow"><i class="ri-arrow-right-line"></i></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="card-img">
+              <img src="images/mechanic-park.jpeg" alt="Mechanic Park" />
+              <div class="card-title-overlay" style="color: #f5b942">
+                MECHANIC<br />PARK
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="tag">Simulation</span>
+              <p>
+                Симулятор управления парком аттракционов с реалистичной физикой.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="platform-icons">
+                <i class="ri-android-line"></i>
+                <i class="ri-apple-line"></i>
+              </div>
+              <div class="card-arrow"><i class="ri-arrow-right-line"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="container">
+        <h2>Как мы <span class="accent">работаем</span></h2>
+        <div class="steps">
+          <div class="step">
+            <div class="step-top">
+              <div class="step-icon"><i class="ri-chat-3-line"></i></div>
+              <span class="step-num">01</span>
+            </div>
+            <h3>Обсуждение</h3>
+            <p>Изучаем идею и требования</p>
+          </div>
+          <div class="step">
+            <div class="step-top">
+              <div class="step-icon"><i class="ri-focus-3-line"></i></div>
+              <span class="step-num">02</span>
+            </div>
+            <h3>Планирование</h3>
+            <p>Проектируем механику и дизайн</p>
+          </div>
+          <div class="step">
+            <div class="step-top">
+              <div class="step-icon"><i class="ri-code-s-slash-line"></i></div>
+              <span class="step-num">03</span>
+            </div>
+            <h3>Разработка</h3>
+            <p>Создаем игру и контент</p>
+          </div>
+          <div class="step">
+            <div class="step-top">
+              <div class="step-icon"><i class="ri-bug-line"></i></div>
+              <span class="step-num">04</span>
+            </div>
+            <h3>Тестирование</h3>
+            <p>Проверяем, полируем и улучшаем</p>
+          </div>
+          <div class="step">
+            <div class="step-top">
+              <div class="step-icon"><i class="ri-rocket-line"></i></div>
+              <span class="step-num">05</span>
+            </div>
+            <h3>Запуск</h3>
+            <p>Релиз и поддержка проекта</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-cta">
+            <h2>Готовы создать<br />что-то <span>легендарное?</span></h2>
+            <p>Давайте обсудим ваш проект!</p>
+            <button class="btn-primary">
+              Связаться с нами <i class="ri-arrow-right-line"></i>
+            </button>
+          </div>
+
+          <div class="footer-brand">
+            <div class="logo-wrap">
+              <div class="logo-text">DIGITAL<br />HUNTERS</div>
+            </div>
+            <p>Создаем игры, в которые хочется играть.</p>
+            <div class="social-icons">
+              <a href="#"><i class="ri-discord-line"></i></a>
+              <a href="#"><i class="ri-telegram-line"></i></a>
+              <a href="#"><i class="ri-linkedin-line"></i></a>
+              <a href="#"><i class="ri-youtube-line"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-contact">
+            <h4>Контакты</h4>
+            <div class="contact-item">
+              <i class="ri-mail-line"></i>
+              <a href="mailto:hello@digitalhunters.studio"
+                >hello@digitalhunters.studio</a
+              >
+            </div>
+            <div class="contact-item">
+              <i class="ri-phone-line"></i>
+              <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+            </div>
+            <div class="contact-item">
+              <i class="ri-map-pin-line"></i>
+              Москва, Россия
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2024 Digital Hunters. Все права защищены.</span>
+          <div class="footer-bottom-links">
+            <a href="#">Политика конфиденциальности</a>
+            <a href="#">Условия использования</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
